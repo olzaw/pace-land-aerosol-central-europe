@@ -1,0 +1,15 @@
+name: pace-land-aerosol
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - earthaccess
+  - netcdf4
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - tabulate
+  - basemap
+  - basemap-data
+  - pyhdf

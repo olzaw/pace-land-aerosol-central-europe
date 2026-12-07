@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "pace-land-aerosol-central-europe: collocation and analysis code for the evaluation of PACE OCI, SPEXone and HARP2 land aerosol retrievals over Central Europe"
+version: 1.0.0
+date-released: 2026-12-02
+license: MIT
+repository-code: "https://github.com/olzaw/pace-land-aerosol-central-europe"
+authors:
+  - family-names: "Zawadzka-Mańko"
+    given-names: "Olga"
+    orcid: "https://orcid.org/0000-0001-8751-3914"
+    affiliation: "Institute of Geophysics, Polish Academy of Sciences"
+keywords:
+  - PACE
+  - SPEXone
+  - HARP2
+  - OCI
+  - aerosol optical depth
+  - AERONET
+  - polarimetry

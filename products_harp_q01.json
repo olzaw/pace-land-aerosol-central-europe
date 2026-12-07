@@ -1,0 +1,301 @@
+{
+  "OCI_UAA": {
+    "short_name": "PACE_OCI_L2_AER_UAA",
+    "version": "3.1",
+    "aod_var": "geophysical_data/Aerosol_Optical_Depth",
+    "wl_var": "Wavelength_Used_all",
+    "wl_index": null,
+    "qa_var": "geophysical_data/Quality_flag_Aerosol_Optical_Depth",
+    "qa_good": [
+      0
+    ],
+    "masks": [
+      {
+        "var": "geophysical_data/Land_Sea_Flag",
+        "good": [
+          1
+        ]
+      }
+    ],
+    "extra_vars": {
+      "aod": {
+        "var": "geophysical_data/Aerosol_Optical_Depth",
+        "wl": [
+          354,
+          388,
+          480,
+          550,
+          670
+        ]
+      },
+      "ssa_nuv": {
+        "var": "geophysical_data/NUV_AerosolSingleScattAlbedo",
+        "wl": [
+          354,
+          388,
+          480,
+          550,
+          670
+        ]
+      },
+      "aaod": {
+        "var": "geophysical_data/AAOD",
+        "wl": [
+          354,
+          388,
+          550
+        ]
+      },
+      "alh_nuv": {
+        "var": "geophysical_data/NUV_AerosolLayerHeight"
+      },
+      "alh_o2b": {
+        "var": "geophysical_data/O2B_AerosolLayerHeight"
+      },
+      "uvai": {
+        "var": "geophysical_data/NUV_AerosolIndex"
+      },
+      "cld_frac": {
+        "var": "geophysical_data/Aerosol_Cld_Fraction_Land_Ocean"
+      },
+      "sza": {
+        "var": "geolocation_data/solar_zenith_angle"
+      },
+      "vza": {
+        "var": "geolocation_data/sensor_zenith_angle"
+      }
+    }
+  },
+  "SPEX_RTAP": {
+    "short_name": "PACE_SPEXONE_L2_AER_RTAPLAND",
+    "version": "4.0",
+    "aod_var": "geophysical_data/aot550",
+    "wl_var": null,
+    "wl_index": null,
+    "qa_var": "diagnostic_data/quality_flag",
+    "qa_good": [
+      0
+    ],
+    "other_versions": [
+      "3.0"
+    ],
+    "extra_vars": {
+      "aod": {
+        "var": "geophysical_data/aot",
+        "wl": [
+          440,
+          490,
+          550,
+          670,
+          865
+        ]
+      },
+      "aod_fine": {
+        "var": "geophysical_data/aot_fine",
+        "wl": [
+          440,
+          550,
+          865
+        ]
+      },
+      "fmf": {
+        "var": "geophysical_data/fmf",
+        "wl": [
+          550
+        ]
+      },
+      "ae440_870": {
+        "var": "geophysical_data/angstrom_440_870"
+      },
+      "ssa": {
+        "var": "geophysical_data/ssa",
+        "wl": [
+          440,
+          550,
+          670,
+          865
+        ]
+      },
+      "mr": {
+        "var": "geophysical_data/mr",
+        "wl": [
+          550
+        ]
+      },
+      "mi": {
+        "var": "geophysical_data/mi",
+        "wl": [
+          550
+        ]
+      },
+      "reff_fine": {
+        "var": "geophysical_data/reff_fine"
+      },
+      "reff_coarse": {
+        "var": "geophysical_data/reff_coarse"
+      },
+      "vd_fine": {
+        "var": "geophysical_data/vd_fine"
+      },
+      "vd_coarse": {
+        "var": "geophysical_data/vd_coarse"
+      },
+      "sph": {
+        "var": "geophysical_data/sph"
+      },
+      "alh": {
+        "var": "geophysical_data/alh"
+      },
+      "chi2": {
+        "var": "diagnostic_data/chi2"
+      },
+      "nview": {
+        "var": "diagnostic_data/nview"
+      },
+      "cloud_fraction": {
+        "var": "diagnostic_data/cloud_fraction"
+      },
+      "sza": {
+        "var": "geolocation_data/solar_zenith_angle"
+      },
+      "scat_min": {
+        "var": "geolocation_data/scattering_angle",
+        "reduce": "min"
+      },
+      "scat_max": {
+        "var": "geolocation_data/scattering_angle",
+        "reduce": "max"
+      },
+      "height": {
+        "var": "geolocation_data/height"
+      },
+      "bpdf_scale": {
+        "var": "geophysical_data/bpdf_scale"
+      },
+      "ross_thick": {
+        "var": "geophysical_data/ross_thick"
+      },
+      "li_sparse": {
+        "var": "geophysical_data/li_sparse"
+      }
+    }
+  },
+  "HARP2_MAPOL": {
+    "short_name": "PACE_HARP2_L2_MAPOL_LAND",
+    "version": "4.0",
+    "aod_var": "geophysical_data/aot",
+    "wl_var": "sensor_band_parameters/wavelength",
+    "wl_index": null,
+    "qa_var": "diagnostic_data/quality_flag",
+    "qa_good": [
+      0,
+      1
+    ],
+    "extra_vars": {
+      "aod": {
+        "var": "geophysical_data/aot",
+        "wl": [
+          440,
+          550,
+          670,
+          870
+        ]
+      },
+      "aod_fine": {
+        "var": "geophysical_data/aot_fine",
+        "wl": [
+          440,
+          550,
+          870
+        ]
+      },
+      "fmf": {
+        "var": "geophysical_data/fmf",
+        "wl": [
+          550
+        ]
+      },
+      "ae440_870": {
+        "var": "geophysical_data/angstrom_440_870"
+      },
+      "ssa": {
+        "var": "geophysical_data/ssa",
+        "wl": [
+          440,
+          550,
+          670,
+          870
+        ]
+      },
+      "mr": {
+        "var": "geophysical_data/mr",
+        "wl": [
+          550
+        ]
+      },
+      "mi": {
+        "var": "geophysical_data/mi",
+        "wl": [
+          550
+        ]
+      },
+      "reff_fine": {
+        "var": "geophysical_data/reff_fine"
+      },
+      "reff_coarse": {
+        "var": "geophysical_data/reff_coarse"
+      },
+      "vd_fine": {
+        "var": "geophysical_data/vd_fine"
+      },
+      "vd_coarse": {
+        "var": "geophysical_data/vd_coarse"
+      },
+      "sph": {
+        "var": "geophysical_data/sph"
+      },
+      "alh": {
+        "var": "geophysical_data/alh"
+      },
+      "ndvi": {
+        "var": "geophysical_data/land_ndvi"
+      },
+      "wsa": {
+        "var": "geophysical_data/land_white_sky_albedo",
+        "wl": [
+          440,
+          550,
+          670,
+          870
+        ]
+      },
+      "chi2": {
+        "var": "diagnostic_data/chi2"
+      },
+      "nv_ref": {
+        "var": "diagnostic_data/nv_ref"
+      },
+      "nv_dolp": {
+        "var": "diagnostic_data/nv_dolp"
+      },
+      "bpol": {
+        "var": "geophysical_data/land_bpol"
+      },
+      "kvol": {
+        "var": "geophysical_data/land_kvol"
+      },
+      "kgeo": {
+        "var": "geophysical_data/land_kgeo"
+      },
+      "fiso": {
+        "var": "geophysical_data/land_fiso",
+        "wl": [
+          440,
+          550,
+          670,
+          870
+        ]
+      }
+    }
+  }
+}
